@@ -1,0 +1,8 @@
+# Versions ORIGIN was made with (Python 3.13, Windows 11, NVIDIA RTX 5070 Laptop GPU)
+moderngl>=5.13
+numpy>=2.3
+scipy>=1.16
+pillow>=11
+matplotlib>=3.10
+# full ffmpeg build (encoding; also used for 10-bit HEVC). Any ffmpeg on PATH works as well.
+imageio-ffmpeg>=0.6

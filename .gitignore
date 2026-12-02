@@ -1,0 +1,30 @@
+# This folder also holds unrelated work; the repository is an allow-list.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/media/
+!/claude/
+
+# generated output (renders, previews, audio) — the film itself is attached to the GitHub release
+/claude/build/*
+# ...except the per-shot working notes Claude kept during the final session
+!/claude/build/wip/
+/claude/build/wip/*/*
+!/claude/build/wip/*/NOTES.md
+
+# not part of ORIGIN
+/claude/meme/
+/claude/tools/
+
+# fonts that are not used by the film
+/claude/assets/fonts/Cinzel.ttf
+/claude/assets/fonts/CormorantGaramond.ttf
+/claude/assets/fonts/Manrope.ttf
+/claude/assets/fonts/Syne.ttf
+/claude/assets/fonts/Unbounded.ttf
+
+__pycache__/
+*.pyc
